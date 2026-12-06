@@ -7,9 +7,20 @@ tamper-evident record of every access, scoped to what your identity is cleared t
 ## Install
 
 ```
-claude plugin marketplace add AIVMNetwork/aivm-integrations
+claude plugin marketplace add Hey-Brain/heybrain-claude-plugin
 claude plugin install brain-memory@aivm
 ```
+
+> **Already installed from `AIVMNetwork/aivm-integrations`?** This repo moved to
+> `Hey-Brain/heybrain-claude-plugin`. The old address still redirects for now, but re-add the
+> marketplace so updates keep working:
+>
+> ```
+> claude plugin marketplace remove aivm
+> claude plugin marketplace add Hey-Brain/heybrain-claude-plugin
+> ```
+>
+> The plugin name (`brain-memory@aivm`) and your credentials are unchanged.
 
 Then set your credentials (get them from **heybrain.io → Connect Claude Code**):
 
