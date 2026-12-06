@@ -6,7 +6,7 @@
     "name": "AIVM"
   },
   "homepage": "https://heybrain.io",
-  "repository": "https://github.com/AIVMNetwork/aivm-integrations",
+  "repository": "https://github.com/Hey-Brain/heybrain-claude-plugin",
   "license": "MIT",
   "keywords": [
     "memory",
